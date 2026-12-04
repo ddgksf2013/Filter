@@ -14,6 +14,10 @@ DOMAIN,sycm.mmstat.com
 # > bilibili
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
+# 分流优化按更长的 host-suffix 优先，父域名盖不住广告规则里的下列拒绝项
+DOMAIN-SUFFIX,mcdn.bilivideo.cn
+DOMAIN-SUFFIX,mcdn.bilivideo.com
+DOMAIN-SUFFIX,httpdns.bilivideo.com
 # > google
 DOMAIN-SUFFIX,blog.google
 DOMAIN-SUFFIX,googletraveladservices.com
